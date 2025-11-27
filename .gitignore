@@ -1,0 +1,21 @@
+# Python virtual env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# macOS
+.DS_Store
+
+# MLflow runs (can be large)
+mlruns/
+
+# Big raw data (optional, you can regenerate)
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
